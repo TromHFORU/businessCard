@@ -1,0 +1,38 @@
+        body{
+            margin: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .wrapper{
+            margin:100px auto;
+            width: 450px;
+            display: flex;
+            justify-content: space-around; 
+                        color: black;
+            padding: 20px;
+            border-bottom:10px solid purple;
+            background-color: rgb(155, 237, 141);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            transition: transform 0.3s ease, box-shadow 0.3s ease; 
+        }
+        .wrapper:hover {
+            /* Lifts the card up by 8px and scales it up slightly (1.02x) */
+             transform: translateY(-8px) scale(1.02);
+    
+             /* Makes the shadow deeper and softer to look like it is floating */
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .avatar{
+           
+            width: 200px;
+            height: 200px;
+            margin: auto;
+            border-radius: 50%;
+           
+        }
+        .item{
+           margin: auto;
+           text-align: center;
+           font-family: 'Courier New', Courier, monospace;
+           
+            
+        }
